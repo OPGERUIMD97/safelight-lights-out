@@ -35,6 +35,11 @@ Checked against the Safelight source:
 
 The app does not expose the photo rectangle on the extension API. This uses those two stable attributes rather than Tailwind class names.
 
+## Changelog
+
+### 1.0.2
+- Prefer `api.navigation.current()` when deciding if Library is active (Safelight 3.2.8+), with the old store fallback.
+
 ## License
 
 MIT

@@ -96,6 +96,9 @@ export function deactivate() {
 }
 
 function inLibrary() {
+  if (api && api.navigation && typeof api.navigation.current === "function") {
+    return api.navigation.current() === "library";
+  }
   const store = api && api.stores && api.stores.useUIStore;
   if (!store || typeof store.getState !== "function") return false;
   return store.getState().activeModule === "library";
